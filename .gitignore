@@ -1,0 +1,11 @@
+# Backup files
+logo-original-backup.png
+logo-cropped.png
+logo-temp.png
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/

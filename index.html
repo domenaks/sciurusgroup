@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SciurusGroup - Professional IT Solutions for Your Business</title>
+    <meta name="description"
+        content="SciurusGroup provides comprehensive IT equipment, software, hardware solutions, and professional services for offices and businesses. Transform your business with cutting-edge technology.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo-container">
+                <img src="logo.png?t=1764756800" alt="SciurusGroup Logo" class="logo">
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link btn-primary">Get Started</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle mobile menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <img src="images/server-room-neutral.png?t=1764756800" alt="Enterprise Server Infrastructure"
+                class="hero-bg-image">
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-on-scroll">
+                    Enterprise IT Solutions for <span class="gradient-text">Modern Business</span>
+                </h1>
+                <p class="hero-subtitle animate-on-scroll">Comprehensive IT infrastructure, hardware solutions, and
+                    managed services that empower your organization to thrive in the digital age.</p>
+                <div class="hero-cta animate-on-scroll">
+                    <a href="#services" class="btn btn-primary btn-large">Explore Our Services</a>
+                    <a href="#contact" class="btn btn-secondary btn-large">Get in Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Comprehensive IT Services</h2>
+                <p class="section-subtitle">Everything your business needs to thrive in the digital age</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card animate-on-scroll" id="service-hardware">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" />
+                            <line x1="8" y1="21" x2="16" y2="21" />
+                            <line x1="12" y1="17" x2="12" y2="21" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Hardware Solutions</h3>
+                    <p class="service-description">
+                        Premium computers, servers, networking equipment, and peripherals from leading manufacturers.
+                        We source, configure, and deploy the perfect hardware for your needs.
+                    </p>
+                    <ul class="service-features">
+                        <li>Desktop & Laptop Procurement</li>
+                        <li>Server Infrastructure</li>
+                        <li>Network Equipment</li>
+                        <li>Peripheral Devices</li>
+                    </ul>
+                </div>
+
+                <div class="service-card animate-on-scroll" id="service-software">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="16 18 22 12 16 6" />
+                            <polyline points="8 6 2 12 8 18" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Software Licensing</h3>
+                    <p class="service-description">
+                        Legal, cost-effective software licensing for businesses of all sizes.
+                        From operating systems to specialized business applications.
+                    </p>
+                    <ul class="service-features">
+                        <li>Microsoft 365 & Azure</li>
+                        <li>Enterprise Software</li>
+                        <li>Security Solutions</li>
+                        <li>License Management</li>
+                    </ul>
+                </div>
+
+                <div class="service-card animate-on-scroll" id="service-support">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">IT Support & Maintenance</h3>
+                    <p class="service-description">
+                        24/7 technical support and proactive maintenance to keep your systems running smoothly.
+                        Minimize downtime and maximize productivity.
+                    </p>
+                    <ul class="service-features">
+                        <li>Help Desk Support</li>
+                        <li>System Monitoring</li>
+                        <li>Preventive Maintenance</li>
+                        <li>Emergency Response</li>
+                    </ul>
+                </div>
+
+                <div class="service-card animate-on-scroll" id="service-cloud">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Cloud Solutions</h3>
+                    <p class="service-description">
+                        Modernize your infrastructure with scalable cloud services.
+                        Migration, deployment, and management of cloud-based solutions.
+                    </p>
+                    <ul class="service-features">
+                        <li>Cloud Migration</li>
+                        <li>Hybrid Solutions</li>
+                        <li>Data Backup</li>
+                        <li>Disaster Recovery</li>
+                    </ul>
+                </div>
+
+                <div class="service-card animate-on-scroll" id="service-networking">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="12" cy="12" r="2" />
+                            <path
+                                d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Network Infrastructure</h3>
+                    <p class="service-description">
+                        Design, implement, and optimize your network infrastructure for maximum performance and
+                        security.
+                    </p>
+                    <ul class="service-features">
+                        <li>Network Design</li>
+                        <li>Wi-Fi Solutions</li>
+                        <li>VPN Setup</li>
+                        <li>Network Security</li>
+                    </ul>
+                </div>
+
+                <div class="service-card animate-on-scroll" id="service-consulting">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">IT Consulting</h3>
+                    <p class="service-description">
+                        Strategic IT planning and consulting to align technology with your business goals and drive
+                        growth.
+                    </p>
+                    <ul class="service-features">
+                        <li>IT Strategy</li>
+                        <li>Digital Transformation</li>
+                        <li>Technology Audit</li>
+                        <li>Cost Optimization</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content animate-on-scroll">
+                    <h2 class="section-title">Our Expertise</h2>
+                    <p class="about-text">
+                        SciurusGroup is a leading provider of enterprise IT solutions with over 15 years of experience
+                        delivering innovative technology services to businesses worldwide. We specialize in
+                        comprehensive IT infrastructure management, hardware procurement, software licensing, and
+                        managed services.
+                    </p>
+                    <p class="about-text">
+                        Our mission is to empower organizations through reliable, scalable technology solutions that
+                        drive operational efficiency and business growth. We combine technical excellence with
+                        personalized service to ensure your IT infrastructure supports your strategic objectives.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <strong>Vendor-Neutral Expertise</strong>
+                                <span>We recommend the best solutions for your needs, not our margins</span>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <strong>Proactive Support</strong>
+                                <span>We fix problems before they impact your business</span>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <strong>Scalable Solutions</strong>
+                                <span>Technology that grows with your business</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image animate-on-scroll">
+                    <img src="images/it_team_collaboration_1764679641998.png" alt="SciurusGroup IT Team"
+                        class="about-img">
+                    <div class="tech-partners">
+                        <h4>Trusted Partners</h4>
+                        <div class="tech-stack">
+                            <div class="tech-item">Microsoft</div>
+                            <div class="tech-item">Dell</div>
+                            <div class="tech-item">HPE</div>
+                            <div class="tech-item">Cisco</div>
+                            <div class="tech-item">Lenovo</div>
+                            <div class="tech-item">VMware</div>
+                            <div class="tech-item">AWS</div>
+                            <div class="tech-item">Azure</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section class="featured">
+        <div class="container">
+            <div class="featured-grid">
+                <div class="featured-item animate-on-scroll">
+                    <img src="images/network_infrastructure_1764679657077.png" alt="Enterprise Network Infrastructure"
+                        class="featured-img">
+                    <div class="featured-content">
+                        <h3>Enterprise-Grade Infrastructure</h3>
+                        <p>We deploy and manage robust, scalable IT infrastructure designed to support your business
+                            growth and evolving needs.</p>
+                    </div>
+                </div>
+                <div class="featured-item animate-on-scroll">
+                    <img src="images/office_tech_setup_1764679626290.png" alt="Modern Workspace Solutions"
+                        class="featured-img">
+                    <div class="featured-content">
+                        <h3>Modern Workspace Solutions</h3>
+                        <p>Transform your office with cutting-edge technology that enhances productivity and empowers
+                            your team to work smarter.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-subtitle">Trusted by businesses across industries</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card animate-on-scroll" id="testimonial-1">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">
+                        "SciurusGroup transformed our entire IT infrastructure. Their expertise and proactive
+                        approach have reduced our downtime by 90% and significantly improved productivity."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <div class="author-name">Michael Chen</div>
+                            <div class="author-title">CTO, TechVentures Ltd</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll" id="testimonial-2">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Outstanding service and support. They don't just provide equipment—they partner with
+                        us to ensure our technology aligns with our business goals."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <div class="author-name">Sarah Anderson</div>
+                            <div class="author-title">Operations Manager, GlobalCorp</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll" id="testimonial-3">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Their cloud migration service was seamless. The team was knowledgeable, professional,
+                        and delivered exactly what they promised, on time and within budget."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <div class="author-name">David Martinez</div>
+                            <div class="author-title">IT Director, Innovate Solutions</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-content animate-on-scroll">
+                    <h2 class="section-title">Ready to Transform Your IT?</h2>
+                    <p class="contact-text">
+                        Let's discuss how SciurusGroup can help your business thrive with the right technology
+                        solutions.
+                        Get in touch today for a free consultation.
+                    </p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="contact-label">Email</div>
+                                <div class="contact-value">aigars@sciurusgroup.lv</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="contact-label">Phone</div>
+                                <div class="contact-value">+1 (555) 123-4567</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="10" r="3" />
+                                    <path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 6.9 8 11.7z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="contact-label">Address</div>
+                                <div class="contact-value">123 Business Park, Tech City</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container animate-on-scroll">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" class="form-input" placeholder="Your Name"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" class="form-input" placeholder="Your Email"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="company" name="company" class="form-input"
+                                placeholder="Company Name">
+                        </div>
+                        <div class="form-group">
+                            <select id="service" name="service" class="form-input" required>
+                                <option value="">Select a Service</option>
+                                <option value="hardware">Hardware Solutions</option>
+                                <option value="software">Software Licensing</option>
+                                <option value="support">IT Support & Maintenance</option>
+                                <option value="cloud">Cloud Solutions</option>
+                                <option value="networking">Network Infrastructure</option>
+                                <option value="consulting">IT Consulting</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" class="form-input" rows="4"
+                                placeholder="Tell us about your needs" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large btn-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="logo.png" alt="SciurusGroup Logo">
+                    <p>Professional IT solutions for modern businesses</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Hardware Solutions</a></li>
+                        <li><a href="#services">Software Licensing</a></li>
+                        <li><a href="#services">IT Support</a></li>
+                        <li><a href="#services">Cloud Solutions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>aigars@sciurusgroup.lv</li>
+                        <li>+1 (555) 123-4567</li>
+                        <li>123 Business Park</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SciurusGroup. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
